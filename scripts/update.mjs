@@ -57,7 +57,7 @@ const s=`<rect x="${x}" y="56" width="${w}" height="12" fill="${c}"/><circle cx=
 x+=w
 return s
 }).join(''))
-save('streak',522,108,[['Contributions',total],['Current streak',current],['Longest streak',longest]].map(([label,n],i)=>t(i*174+87,47,n+(i?' days':''),27,i===1?pink:violet,'middle',700)+t(i*174+87,78,label,16,muted,'middle')).join('')+'<path stroke="#413c58" d="M174 24v60M348 24v60"/>')
+save('streak',522,108,[['Contributions',total],['Current streak',current],['Longest streak',longest]].map(([label,n],i)=>t(i*174+87,47,n+(i?(n===1?' day':' days'):''),27,i===1?pink:violet,'middle',700)+t(i*174+87,78,label,16,muted,'middle')).join('')+'<path stroke="#413c58" d="M174 24v60M348 24v60"/>')
 let last=list.slice(-364),cells='',month=-1
 last.forEach(([date,n],i)=>{
 const x=25+Math.floor(i/7)*15,y=71+i%7*15,c=['#302c45','#705299','#a477df','#ed95c3','#ffd2ad'][n===0?0:n===1?1:n<=3?2:n<=6?3:4]

@@ -2,7 +2,7 @@ name: Refresh public profile
 on:
   push:
     branches: [main]
-    paths: [README.md]
+    paths: [README.md, scripts/update.mjs]
   schedule:
     - cron: '20 4 * * *'
   workflow_dispatch:
